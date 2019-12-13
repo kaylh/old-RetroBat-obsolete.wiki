@@ -21,4 +21,4 @@ To have EmulationStation running in windowed mode:
 ```
 es_is_fullscreen=no
 ```
-Then save your modified settings.
+Then save your modifications.
