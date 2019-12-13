@@ -17,3 +17,4 @@ If your video is named differently, type its name at this value:
 ```
 splashscreen_file=VideoFileNameWithoutSpace.mp4
 ```
+Then save your settings.
