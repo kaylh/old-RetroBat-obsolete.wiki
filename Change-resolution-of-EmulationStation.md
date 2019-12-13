@@ -1,6 +1,6 @@
-With a good text editor such as Notepad++, edit **emulationstation.cfg** located in the "configs" folder of your RetroBat installation.
+With a good text editor such as Notepad++, edit **emulationstation.cfg** in the "configs" folder of your RetroBat installation.
 
-You need to look at these three values:
+Now look at these three values:
 
 ```
 es_resolution_width=1920
@@ -10,7 +10,7 @@ es_is_fullscreen=yes
 
 "es_resolution_width" represent the horizontal size.
 "es_resolution_height" represent the vertical size.
-"es_is_fullscreen" allow to define if EmulationStation run in fullscreen or in windowed mode.
+"es_is_fullscreen" can define if EmulationStation run in fullscreen or in windowed mode.
 
 For example, if your screen resolution is 1366x768, edit settings as follow:
 ```
