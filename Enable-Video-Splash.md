@@ -11,7 +11,7 @@ To enable video splash, type "yes" instead of "no" at "play_splash_video=" like 
 play_splash_video=yes
 ```
 Then copy a video file with .mp4 extension in `%setup_dir%\emulationstation\.emulationstation\video`
-The video file named need to be without space, like "splashscreen.mp4".
+The video file need to be named without space, like "splashscreen.mp4".
 
 If your video is named differently, type its name at this value:
 ```
