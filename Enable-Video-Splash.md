@@ -13,7 +13,7 @@ play_splash_video=yes
 Then copy a video file with .mp4 extension in `%setup_dir%\emulationstation\.emulationstation\video`
 The video file need to be named without space, like "splashscreen.mp4".
 
-If your video is named differently, type its name at like this:
+If your video is named differently, type its name like this:
 ```
 splashscreen_file=VideoFileNameWithoutSpace.mp4
 ```
