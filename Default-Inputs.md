@@ -33,6 +33,7 @@ Other controller may have slightly different inputs
 - Save State: Hotkey + F2
 - Load State: Hotkey + F3
 - Pause: Hotkey + P
+- Exit RetroArch: Hotkey + F4
 - Previous Save Slot: Hotkey + F6
 - Next Save Slot: Hotkey + F6
 - Screenshots: Hotkey + F8
@@ -51,6 +52,7 @@ Other controller may have slightly different inputs
 - Save State: Hotkey + X
 - Load State: Hotkey + Y
 - Pause: Hotkey + A
+- Exit RetroArch: Hotkey + Start
 - Previous Save Slot: Hotkey + LB
 - Next Save Slot: Hotkey + RB
 - Screenshots: Hotkey + B
