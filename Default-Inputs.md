@@ -1,3 +1,5 @@
+##### Since RetroBat v2.1
+
 #### Default keyboard input for EmulationStation:
 
 - Main Menu: Enter
