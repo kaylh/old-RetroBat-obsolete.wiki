@@ -45,14 +45,14 @@ Other controller may have slightly different inputs
 
 Other controller may have slightly different inputs
 
-- Hotkey: Back
-- RetroArch Menu: Hold Start for 2 sec
+- Hotkey: Start
+- RetroArch Menu: Down + Select
 - Validate: A
 - Cancel: B
 - Save State: Hotkey + X
 - Load State: Hotkey + Y
 - Pause: Hotkey + A
-- Exit RetroArch: Hotkey + Start
+- Exit RetroArch: Hotkey + Select
 - Previous Save Slot: Hotkey + LB
 - Next Save Slot: Hotkey + RB
 - Screenshots: Hotkey + B
