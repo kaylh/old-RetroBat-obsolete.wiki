@@ -1,4 +1,4 @@
-##### Since RetroBat v2.1
+##### From RetroBat v2.1
 
 #### Default keyboard input for EmulationStation:
 
