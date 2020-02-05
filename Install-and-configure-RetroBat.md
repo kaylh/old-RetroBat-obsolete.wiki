@@ -5,7 +5,7 @@ Author: Lorenzolamas
 
 #### Prerequisites:
 
-If you are under Windows 7, Powershell is not necessarily installed base, you will need to download and install it, it is available here: https://github.com/PowerShell/PowerShell/releases/tag/v6.2.2 (PowerShell-6.2.2-win-x64 or x86.msi)
+If you are under Windows 7, Powershell is not necessarily installed, you may need to download and install it, it is available here: https://github.com/PowerShell/PowerShell/releases/tag/v6.2.2 (PowerShell-6.2.2-win-x64 or x86.msi)
 
 #### 1) First, you need to download the installation archive in the download section.
 
