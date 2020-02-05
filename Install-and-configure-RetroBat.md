@@ -117,9 +117,11 @@ U an info.txt file in this folder will tell you what to do.
  
 #### 12) Go back to the RetroBat folder, and run the retro.bat file
 
+![image](https://www.retrobat.ovh/img_tuto_2.1/16.png)
+
 EmulationStation launches:
 
-![image](https://www.retrobat.ovh/img_tuto_2.1/16.png)
+![image](https://www.retrobat.ovh/img_tuto_2.1/17.png)
 
 To navigate in EmulationStation using the keyboard, use the arrow keys and the following:
 
@@ -142,7 +144,7 @@ Select Retrobat, as above, and validate (X on the keyboard) and you will access 
 Select "RETROARCH (MULTICORES EMULATOR)" and you should access the RetroArch interface
 (Retroarch is an interface which manages several emulators (more than 100s) via "Cores")
  
-To move around in Retroarch using the keyboard, use the arrow keys, Enter key to validate and Backspace to go back or cancel. F4 to exit Retroarch and return to EmulationStation.
+To navigate in Retroarch using the keyboard, use the arrow keys, Enter key to validate and Backspace to go back or cancel. F4 to exit Retroarch and return to EmulationStation.
 
 If your controller isn't too exotic, it will be automatically recognized and configured by Retroarch so you don't need to change anything.
 
