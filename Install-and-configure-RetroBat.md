@@ -94,16 +94,17 @@ You can edit this file like this:
 
 - If you want to switch to windowed mode you can adjust the resolution (in bold):
 
-es_resolution_width=1920
-es_resolution_height=1080
+es_resolution_width=**1920**
+
+es_resolution_height=**1080**
 
 - If you want to run Retrobat in full screen or in window mode. (yes or no):
 
-es_is_fullscreen=no
+es_is_fullscreen=**no**
 
 - If you want to activate a video intro before running EmulationStation (yes or no):
 
-play_splash_video=no
+play_splash_video=**no**
 
 If yes, you must change "no" by "yes" and name your video file in mp4 format "splashscreen.mp4"
 
