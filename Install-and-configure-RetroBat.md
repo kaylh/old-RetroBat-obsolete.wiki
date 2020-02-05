@@ -57,20 +57,17 @@ Here you can download 2 additional themes 100% compatible with RetroBat:
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/7c.png)
 
-#### 9) Then go to the "emulators" folder
+#### 9) Now take a look on the "emulators" folder
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/8.png)
 
-Here is the list of the files of RetroArch and the "standalone" emulators (ie which work without Retroarch) displayed.
+Here is the folders where files for RetroArch and "standalone" emulators (ie which work without Retroarch) need to be installed.
 Note that OpenBor is not an emulator but a "Beat Them Up" type game engine (to make game like Final Fight, Double Dragon ...)
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/9.png)
  
-In each emulator folder you find an info.txt file which tells you where to download the emulator and in what folder it should be installed.
-
-For example, on the image below in the "applewin" folder (it is an Apple II emulator) it's indicated that the emulator need to be downloaded from the site https://github.com/AppleWin/AppleWin/releases
-
-And the files of this emulator must be placed in the folder ..\emulators\applewin (in the same folder where the info.txt file is located).
+In each emulator folder you find an info.txt file telling you where to download the emulator and what folder to install it.
+For example, on the image below in the "applewin" folder (it is an Apple II emulator) it's showed that the emulator need to be downloaded from the site https://github.com/AppleWin/AppleWin/releases and the files of this emulator must be placed in the folder `..\emulators\applewin` (in the same folder where the info.txt file is located).
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/10.png)
 
@@ -78,40 +75,44 @@ And the files of this emulator must be placed in the folder ..\emulators\applewi
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/11.png)
 
-In the "bios" folder there is a bios.txt file listing bios needed for each emulators and to be putted in this folder (unless different instructions).
+In the "bios" folder there is a bios.txt file listing bios needed for each emulators and where to put them.
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/12.png)
 
-#### 11) Then go to the "configs" folder
+#### 11) Open the "configs" folder
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/13.png)
 
-A file named "emulationstation.cfg" is present in this folder, open it.
+A file named "emulationstation.cfg" exist in this folder, please open it.
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/14.png)
 
 You can edit this file like this:
 
-- If you want to switch to windowed mode you can adjust the resolution (in bold):
+- If you want to switch to windowed mode you can adjust the resolution by changing the number after "=":
 
-es_resolution_width=**1920**
-es_resolution_height=**1080**
+```
+es_resolution_width=1920
+es_resolution_height=1080
+```
 
 - If you want to run Retrobat in full screen or in window mode. (yes or no):
 
-es_is_fullscreen=**no**
+```
+es_is_fullscreen=no
+```
 
-- If you want to activate a video intro before running EmulationStation (yes or no):
+- If you want to enable a video introduction before EmulationStation running (yes or no):
 
+```
 play_splash_video=**no**
+```
 
-If yes, you must change "no" by "yes" and name your video file in mp4 format "splashscreen.mp4"
+You need change "no" by "yes" and name your video file in mp4 format like "splashscreen.mp4"
 
-This file must be placed in the "video" folder located in: `%setup_dir%\emulationstation\.emulationstation\video`
+This file should be placed in the "video" folder, located in: `%setup_dir%\emulationstation\.emulationstation\video`
 
--If you want to activate autorun of the joytokey software (yes or no).
-Joytokey must be installed in the folder `%setup_dir%\system\joytokey`
-U an info.txt file in this folder will tell you what to do.
+-If you want to enable joytokey software to run when you play a game, Joytokey need to be installed in the folder `%setup_dir%\system\joytokey`. The file info.txt in this folder will tell you what to do.
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/15.png)
  
@@ -119,36 +120,36 @@ U an info.txt file in this folder will tell you what to do.
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/16.png)
 
-EmulationStation launches:
+EmulationStation is running:
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/17.png)
 
-To navigate in EmulationStation using the keyboard, use the arrow keys and the following:
+To navigate in EmulationStation use keyboard with arrows and the following keys:
 
-- Main Menu: Enter key
+- Main Menu: Enter
 - Validate: X
 - Return: Z
 
-Press Enter to access the configuration menu of your controller (s) (Pad or stick arcade ...)
+Press Enter to access the settings for your controller (s) (Pad or stick arcade ...)
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/20b.png)
  
-#### 13) Return to the system selection interface:
+#### 13) Return to emulators section:
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/21.png)
 
-Select Retrobat, as above, and validate (X on the keyboard) and you will access this menu:
+Select RetroArch, as above, and validate (X on the keyboard) and you will go to this menu:
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/22.png)
 
-Select "RETROARCH (MULTICORES EMULATOR)" and you should access the RetroArch interface
-(Retroarch is an interface which manages several emulators (more than 100s) via "Cores")
+Select "RETROARCH (MULTICORES EMULATOR)" and you will go to the RetroArch interface
+(Retroarch is an interface to manage several emulators (more than 100s) via "Cores")
  
-To navigate in Retroarch using the keyboard, use the arrow keys, Enter key to validate and Backspace to go back or cancel. F4 to exit Retroarch and return to EmulationStation.
+To navigate in Retroarch with the keyboard, use the arrow keys, Enter to validate and Backspace to go back or cancel. F4 to exit Retroarch and return to EmulationStation.
 
-If your controller isn't too exotic, it will be automatically recognized and configured by Retroarch so you don't need to change anything.
+If your controller isn't too exotic, it should be automatically recognized and configured by Retroarch, so you don't need to change anything.
 
-If you need to make some modification, go to "Settings" then "Inputs":
+If you need to make some modifications, go to "Settings" then "Inputs":
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/25.png)
 
@@ -162,15 +163,15 @@ Then quit Retroarch with "F4". Launch Retroarch again:
 
 Go back to "Settings" then "Input"
 
-Then at the bottom you will have access to a menu which will allow you to configure your controllers:
+Then at the bottom you will have access to a menu to configure your controllers:
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/27.png)
 
-If your controllers are already recognized by Retroarch, you will have nothing, or not much to configure in this menu.
+If your controllers are already recognized by Retroarch, you may have nothing to configure here.
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/28.png)
 
-#### 14) Here is the list of Retroarch cores preinstalled during the installation of RetroBat:
+#### 14) Here is the list of Retroarch cores already installed while you setup RetroBat:
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/cores.png)
 
@@ -182,14 +183,14 @@ Then "Update cores" and "Update installed cores".
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/30.png)
 
-And finally F4 to quit Retroarch, and again F4 to quit EmulationStation and return to Windows.
+And finally, press F4 to quit Retroarch, and F4 agin to exit EmulationStation and return to Windows.
 
-#### 15) To add roms and games, you must access the "roms" folder and place the files in the corresponding folders:
-For example, Sega Game Gear roms in the "gamegear" folder, Nintendo Game Boy roms in the "gb" folder or "gb2players" if it is a Game Boy game playable for 2 etc ...
+#### 15) To add roms and games, access the "roms" folder and place the files in relating folders:
+For example, Sega Game Gear roms in the "gamegear" folder, Nintendo Game Boy roms in the "gb" folder or "gb2players" if it is a Game Boy game playable for 2..
 
 ![image](https://www.retrobat.ovh/img_tuto_2.1/roms.png)
 
-Then relaunch Retro.bat, and your added roms and games should be selectable and playable if you're not using old dumps.
+Then launch again Retro.bat, and you should be able to select and play your added roms and games, if you're not using old dumps.
 
 Good game !
 
