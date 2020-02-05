@@ -194,5 +194,8 @@ Then relaunch Retro.bat, and your added roms and games should be selectable and 
 Good game !
 
 ##### Usefull links:
-- Details for the default inputs in EmulationStation and Retroarch: https://github.com/kaylh/RetroBat/wiki/Default-Inputs
-- Configuration of the video intro: https://github.com/kaylh/RetroBat/wiki/Enable-video-splash
+- Details for the default inputs in EmulationStation and Retroarch:
+https://github.com/kaylh/RetroBat/wiki/Default-Inputs
+
+- Configuration of the video intro: 
+https://github.com/kaylh/RetroBat/wiki/Enable-video-splash
