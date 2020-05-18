@@ -1,4 +1,4 @@
-Please find here a non exhaustive list of fully compatible themes with EmulationStation FCAMOD and RetroBat:
+Here is a non exhaustive list of fully compatible themes with RetroBat:
 
 - [Carbon](https://github.com/kaylh/es-theme-carbon) 
 - [NextFull](https://github.com/kaylh/es-theme-nextfull)
