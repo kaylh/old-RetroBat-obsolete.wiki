@@ -1,4 +1,4 @@
-|System|ROMs Folder|Emulators|Extensions|BIOS|Link to Wikipedia|
+|System|ROMs Folder|Emulators|Extensions|BIOS|Read on Wikipedia|
 | :---:| :---:| :---:| :---:| :---:| :---:|
 |<sub>3do</sub>|<sub>3do</sub>|<sub>[lr-4do](https://github.com/libretro/4do-libretro) </sub>|<sub>.iso</sub>|<sub>panafz10.bin</sub>|[![wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/3DO-FZ1-Console-Set.png/160px-3DO-FZ1-Console-Set.png)](https://en.wikipedia.org/wiki/3DO_Interactive_Multiplayer)
 |<sub>Amiga 500</sub>|<sub>amiga500</sub>|<sub>[UAE4ARM](https://github.com/Chips-fr/uae4arm-rpi/), [UAE4ALL2](https://github.com/RetroPie/uae4all2)</sub>|<sub>.adf .adz .dms .exe .rp9 .zip</sub>|<sub>kick13.rom, kick20.rom, kick31.rom</sub>|[![wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Amiga500_system.jpg/160px-Amiga500_system.jpg)](https://en.wikipedia.org/wiki/Amiga_500)
