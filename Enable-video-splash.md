@@ -1,3 +1,5 @@
+#### For RetroBat v2.1 only
+
 Edit **emulationstation.cfg** located in "configs" folder of your RetroBat installation.
 
 You should see these two values:
