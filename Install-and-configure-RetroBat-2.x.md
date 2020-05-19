@@ -1,5 +1,5 @@
 
-### Tutorial: Installation and configuration of Retrobat (from 2.1)
+### Tutorial: Installation and configuration of Retrobat (v2.x)
 
 Author: Lorenzolamas
 
