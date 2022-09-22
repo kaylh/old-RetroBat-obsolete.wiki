@@ -1,0 +1,1 @@
+![RetroBat](https://raw.githubusercontent.com/kaylh/RetroBat/master/system/resources/retrobat_logo.svg)
